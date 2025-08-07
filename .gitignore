@@ -1,0 +1,30 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+data/
+database/
+
+# Python
+__pycache__/
+*.py[cod]
+.Python
+env/
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# macOS
+.DS_Store
+
+# Large data files
+*.csv
+*.pkl
+*.pickle
+*.h5
